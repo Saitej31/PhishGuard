@@ -12,4 +12,3 @@ for name, value in features.items():
     print(f"{name}: {value}")
 
 print("\nTotal Features:", len(features))
-
