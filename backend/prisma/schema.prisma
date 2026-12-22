@@ -1,0 +1,24 @@
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Scan {
+  id                    Int      @id @default(autoincrement())
+  url                   String
+  prediction            String
+  predictedClass        Int
+  riskScore             Float
+  phishingProbability   Float
+  legitimateProbability Float
+  features              Json?
+  createdAt             DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([prediction])
+}
