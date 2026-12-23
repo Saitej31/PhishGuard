@@ -23,7 +23,11 @@ PhishGuard is a full-stack web application that analyses URLs using a machine-le
 \- \*\*Dashboard Analytics:\*\* Displays total scans, safe URLs, and detected threats.
 
 \- \*\*API Security:\*\* URL validation, security headers, request-size limits, CORS configuration, and rate limiting on the scan endpoint.
+## Screenshots
 
+### Dashboard
+
+![PhishGuard Dashboard](docs/screenshots/dashboard.png)
 
 
 \## Tech Stack
