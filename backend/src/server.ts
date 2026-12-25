@@ -9,7 +9,7 @@ import rateLimit from "express-rate-limit";
 dotenv.config();
 
 const app = express();
-const PORT = 5000;
+const PORT = Number(process.env.PORT) || 5000;
 
 const ML_SERVICE_URL =
   process.env.ML_SERVICE_URL || "http://localhost:8000";
@@ -18,7 +18,8 @@ app.use(helmet());
 
 app.use(
   cors({
-    origin: "http://localhost:5173",
+    origin: process.env.FRONTEND_URL || 
+    "http://localhost:5173",
   })
 );
 
